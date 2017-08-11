@@ -1,5 +1,13 @@
 # EC2 Instance config
 
+## Setup Environment Variables
+```
+cd ~
+nano .profile
+export LOG_ENTRIES=2
+source .profile
+```
+
 ## NVM
 [Install NVM documentation](https://www.digitalocean.com/community/tutorials/como-instalar-node-js-en-ubuntu-16-04-es)
 ```
@@ -16,4 +24,16 @@ nvm use 7.7.4
 [Install PM2 documentation](https://github.com/Unitech/pm2)
 ```
 npm install pm2 -g
+```
+
+## Node packages
+[Install PM2 documentation](https://github.com/Unitech/pm2)
+```
+npm install gulp -g
+```
+
+## Install Tu Profe Node API
+```
+git clone https://github.com/daprieto1/tu-profe-api-node.git
+npm install
 ```
