@@ -39,6 +39,8 @@ npm install bower -g
 git clone https://github.com/daprieto1/tu-profe-api-node.git
 npm install
 pm2 start tu-profe-api-node/app.js --name="TuProfe API"
+pm2 start tu-profe-api-node/workers/assignService.js --name="TuProfe AssignWorker"
+pm2 start tu-profe-api-node/workers/mailSender.js --name="TuProfe MailSenderWorker"
 ```
 
 ## Install Tu Profe Node Front
