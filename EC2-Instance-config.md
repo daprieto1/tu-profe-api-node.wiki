@@ -49,4 +49,18 @@ bower install
 npm i node-sass
 gulp
 cp -R bower_components/ dist/
+cp -R app/images/ dist/
+pm2 start tu-profe-front/server.js --name="TuProfe Front"
+```
+
+## Install Tu Profe Node Admin
+```
+git clone https://github.com/daprieto1/tu-profe-admin.git
+npm install
+bower install
+npm i node-sass
+gulp
+cp -R bower_components/ dist/
+cp -R app/images/ dist/
+pm2 start tu-profe-admin/server.js --name="TuProfe Admin"
 ```
